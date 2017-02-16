@@ -1,0 +1,2 @@
+Alright, this is the Discussion board for the wiki. You can go directly to the Help page if you need any assistance and clarification on the program's documentation.
+[Home](https://github.com/tademey/Hundreded.wiki.git)
